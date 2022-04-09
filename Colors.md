@@ -1,5 +1,3 @@
-## CSS Colors
-
 To define colors, please use css variables set in `📄 /css/colors.css`
 
 ```css

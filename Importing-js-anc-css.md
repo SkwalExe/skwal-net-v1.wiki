@@ -1,5 +1,3 @@
-## Importing css and js files
-
 To import css and js files, please use the `css()` and `js()` php functions.
 
 You have to use these function to prevent the browser from caching the files.

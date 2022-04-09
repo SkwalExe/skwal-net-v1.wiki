@@ -1,5 +1,3 @@
-## Footer
-
 ## Adding the footer to your page
 
 To generate the footer, just use the  `footer()` php function

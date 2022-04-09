@@ -1,5 +1,3 @@
-## Navbar
-
 There are 3 php functions to create the navbar:
 
 Start with the `navbarStart()` function:
