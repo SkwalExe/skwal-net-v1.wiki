@@ -8,3 +8,5 @@ In this wiki, each important part of the website is explained and has its own pa
 - [Navbar](Navbar)
 - [Colors](Colors)
 - [Importing js and css](Importing-js-and-css)
+- [Creating a page](Creating-a-page)
+- [Useful classes](Useful-classes)
